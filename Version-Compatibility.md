@@ -1,2 +1,3 @@
 * Version 3 supports only Rails 4+ and Ruby 2.3+.
 * Version 4 supports Rails 5.1+ and Ruby 2.5+.
+* Version 5 is tested only with Rails 6.1+ and Ruby 2.7+.
